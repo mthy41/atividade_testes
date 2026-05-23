@@ -1,6 +1,6 @@
 # Pet Shop - orientacao para testes
 
-###CT01 
+### CT01 
 Registra pedidos 
 
 *Entrada*: 
@@ -19,7 +19,7 @@ Registra pedidos
 *Esperado*: Aumentar a lista de atendimentos.
 *Obtido*: Passou(x) Não passou( ) Aumentou a lista em 1.
 
-###CT02 
+### CT02 
 Pedido dever ser excluído
 
 *Entrada*: 
@@ -29,7 +29,7 @@ Pedido dever ser excluído
 *Obtido*: Passou( ) Não passou(x) Metodo não esta removendo o atendimento correto.
 
 
-###CT03:
+### CT03:
 Pedido deve ser concluído
 
 *Entrada*: 
@@ -39,7 +39,7 @@ Pedido deve ser concluído
 *Obtido*: Passou(x) Não passou( ) Mas valor não está sendo passado ccorretamente no evento de clicar no botão.
 
 
-###CT04:
+### CT04:
 Não pode conter campos nulos.
 
 *Entrada*: 
