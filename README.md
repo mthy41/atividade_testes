@@ -59,5 +59,6 @@ Não pode conter campos nulos.
 ```
 
 *Esperado*: Lista de atendimentos permanecer do mesmo tamanho.
+
 *Obtido*: Passou( ) Não passou(x) expected 3 but got 4
 
