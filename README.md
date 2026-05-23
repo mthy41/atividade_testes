@@ -17,6 +17,7 @@ Registra pedidos
 ```
 
 *Esperado*: Aumentar a lista de atendimentos.
+
 *Obtido*: Passou(x) Não passou( ) Aumentou a lista em 1.
 
 ### CT02 
@@ -26,6 +27,7 @@ Pedido dever ser excluído
 índice do atendimento recém inserido.
 
 *Esperado*: Aumentar a lista de atendimentos.
+
 *Obtido*: Passou( ) Não passou(x) Metodo não esta removendo o atendimento correto.
 
 
@@ -36,6 +38,7 @@ Pedido deve ser concluído
 índice do atendimento recém inserido.
 
 *Esperado*: Aumentar a lista de atendimentos.
+
 *Obtido*: Passou(x) Não passou( ) Mas valor não está sendo passado ccorretamente no evento de clicar no botão.
 
 
