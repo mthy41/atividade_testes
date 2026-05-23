@@ -4,7 +4,8 @@
 Registra pedidos 
 
 *Entrada*: 
-```{
+```
+{
   tutor: "Ludwig Wittgenstein",
   pet: "Metaphysics",
   especie: "Cachorro",
@@ -12,7 +13,8 @@ Registra pedidos
   servico: "banho",
   data: new Date(),
   observacao: "Whereof one cannot speak, thereof one must be silent.",
-}```
+}
+```
 
 *Esperado*: Aumentar a lista de atendimentos.
 *Obtido*: Passou(x) Não passou( ) Aumentou a lista em 1.
@@ -41,7 +43,8 @@ Pedido deve ser concluído
 Não pode conter campos nulos.
 
 *Entrada*: 
-``` {
+``` 
+{
   tutor: null,
   pet: null,
   especie: null,
@@ -49,7 +52,8 @@ Não pode conter campos nulos.
   servico: null,
   data: null,
   observacao: null
-} ```
+} 
+```
 
 *Esperado*: Lista de atendimentos permanecer do mesmo tamanho.
 *Obtido*: Passou( ) Não passou(x) expected 3 but got 4
